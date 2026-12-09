@@ -41,11 +41,11 @@ LATESTARTSERVICE=true
 
 print_modname() {
   ui_print "*******************************"
-  ui_print "      自定义开机动画和UI声音        "
+  ui_print "     remove_external_display_confirmation        "
   ui_print "*******************************"
   ui_print "                        "
   ui_print "*******************************"
-  ui_print "请看 README.md 文件"
+  ui_print "    "
 }
 
 ##########################################################################################
