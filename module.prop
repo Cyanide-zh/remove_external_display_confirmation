@@ -1,0 +1,7 @@
+id=remove_external_display_confirmation
+name=remove_external_display_confirmation
+version=v1
+versionCode=1
+author=Cyanide_zh
+description=remove external display confirmation on Android 14 and above.
+minMagisk=1400
